@@ -30,6 +30,7 @@ using std::cout;
 #if defined(_WIN32)
   #define WIN32_LEAN_AND_MEAN
   #include <windows.h>
+	#include <GL/glu.h>
 #else
   #include <stdio.h>
 #endif

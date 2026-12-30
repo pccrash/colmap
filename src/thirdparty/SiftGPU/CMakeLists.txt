@@ -50,6 +50,7 @@ COLMAP_ADD_LIBRARY(
         ${OPTIONAL_GPU_SRCS}
     PRIVATE_LINK_LIBS
         OpenGL::GL
+        OpenGL::GLU
         GLEW::GLEW
         ${OPTIONAL_GPU_LINK_LIBS}
 )
